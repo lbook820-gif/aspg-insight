@@ -1,6 +1,7 @@
 // 历史新闻及所有新闻通过月度文件进行管理
 
 // [IMPORTS_START]
+import { news_2027_01 } from './news/news_2027_01';
 import { news_2026_12 } from './news/news_2026_12';
 import { news_2026_11 } from './news/news_2026_11';
 import { news_2026_10 } from './news/news_2026_10';
@@ -41,6 +42,7 @@ export interface NewsItem {
 // 完整新闻数据 = 所有月份新闻合并
 export const newsData: NewsItem[] = [
   // [ARRAY_START]
+  ...news_2027_01,
   ...news_2026_12,
   ...news_2026_11,
   ...news_2026_10,
